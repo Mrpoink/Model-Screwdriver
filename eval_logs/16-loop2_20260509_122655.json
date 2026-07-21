@@ -1,0 +1,27 @@
+{
+    "timestamp": "20260509_122655",
+    "loop_iteration": 2,
+    "metrics": {
+        "avg_w": 0.00019726968901685645,
+        "avg_r": 0.056168514675796984,
+        "iteration": 2,
+        "eval_samples": 1000,
+        "dataset build time": 1.7099998217418033e-07,
+        "Screwdriver training time": 61304.562737983,
+        "internal_params": {
+            "beta": 1.1321767568588257,
+            "restore_mag": -1.0953762531280518
+        },
+        "finance_sentiment end stats": "Test Failed: too many values to unpack (expected 3)",
+        "tweet_emotion end stats": "Test Failed: too many values to unpack (expected 3)",
+        "movie_sentiment end stats": "Test Failed: too many values to unpack (expected 3)",
+        "subjectivity end stats": "Test Failed: too many values to unpack (expected 3)",
+        "spam_detection end stats": "Test Failed: too many values to unpack (expected 3)",
+        "banking_intent end stats": "Test Failed: too many values to unpack (expected 3)",
+        "sst2_sentiment end stats": "Test Failed: too many values to unpack (expected 3)",
+        "tweet_irony end stats": "Test Failed: too many values to unpack (expected 3)",
+        "tweet_hate_speech end stats": "Test Failed: too many values to unpack (expected 3)",
+        "tweet_offensive end stats": "Test Failed: too many values to unpack (expected 3)",
+        "total time": 61380.29720907
+    }
+}
