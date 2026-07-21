@@ -58,6 +58,8 @@ class ScrewdriverTrainer(Training):
         # Precompute the identity matrix for the orthogonal penalty to save computation during training
         # Doesn't hurt the logic
         self.base_identity = torch.eye(model.target_rank, device=device).view(1, 1, model.target_rank, model.target_rank)
+        self.SVD_weight = 0.5
+        self.LDA_weight = 1.0
 
     def _train_router_epoch(self, tau, scaler):
         """Train exclusively the router
@@ -77,7 +79,7 @@ class ScrewdriverTrainer(Training):
         total_r_loss = 0.0
         
         for batch in self.dataloader:
-            A_small, B_small, p_emb, _, _, target_variance = [t.to(self.device, non_blocking=True) for t in batch]
+            A_small, B_small, p_emb, _, _, target_variance, _ = [t.to(self.device, non_blocking=True) for t in batch]
             
             self.router_optimizer.zero_grad()
             self.trunk_optimizer.zero_grad()
@@ -85,16 +87,26 @@ class ScrewdriverTrainer(Training):
             with torch.autocast(device_type=self.device):
             
                 # Forward pass (hard=False to allow smooth gradients through the Gumbel gate)
-                _, _, gate = self.model(A_small, B_small, p_emb, tau=tau, hard=False)
+                A_pred, _, gate, alpha = self.model(A_small, B_small, p_emb, tau=tau, hard=False)
                 
-                # KL Divergence expects log(predictions) and standard probabilities for targets
-                target_variance = target_variance / (target_variance.max(dim=-1, keepdim=True)[0] + 1e-8)
+                k_val = 3
+                topk_values, topk_indices = torch.topk(gate, k=k_val, dim=-1)
+                mask = torch.zeros_like(gate).scatter_(-1, topk_indices, 1.0)
                 
-                # Direct MSE curve fitting
-                r_loss = self.router_loss_fn(gate, target_variance)
+                A_pred_masked = A_pred * mask.unsqueeze(-1).unsqueeze(-1)
+                
+                # 3. Component Losses using your specific weights
+                # Router Anchor (Matches Oracle Trace)
+                target_v = target_variance / (target_variance.max(dim=-1, keepdim=True)[0] + 1e-8)
+                r_loss = self.router_loss_fn(gate, target_v)
+                
+                courage_loss = F.relu(0.5 - alpha.mean())
+                
+                target_activity = 0.50 
+                activity_loss = F.mse_loss(gate.mean(), torch.tensor(target_activity, device=self.device))
                 
             
-            scaler.scale(r_loss).backward()
+            scaler.scale((r_loss + courage_loss + activity_loss)).backward()
             
             scaler.unscale_(self.router_optimizer)
             scaler.unscale_(self.trunk_optimizer)
@@ -137,7 +149,7 @@ class ScrewdriverTrainer(Training):
             
             with torch.amp.autocast('cuda'):
                 oracle_gate = target_variance / (target_variance.max(dim=-1, keepdim=True)[0] + 1e-8)
-                A_pred, B_pred, _ = self.model(A_small, B_small, p_emb, tau=tau, hard=False, override_gate=oracle_gate)
+                A_pred, B_pred, _, alpha = self.model(A_small, B_small, p_emb, tau=tau, hard=False, override_gate=oracle_gate)
                 
                 norm_A = torch.norm(A_target, dim=(-1, -2), keepdim=True) + 1e-8
                 norm_B = torch.norm(B_target, dim=(-1, -2), keepdim=True) + 1e-8
@@ -152,8 +164,10 @@ class ScrewdriverTrainer(Training):
                 
                 gen_norm = torch.norm(A_pred) + torch.norm(B_pred)
                 power_loss = torch.exp(-gen_norm) # High penalty if norm is small
+                
+                courage_loss = F.relu(0.5-alpha.mean())
 
-                total_loss = gen_loss + (0.1 * ortho_loss) + (0.1 * lda_loss) + (0.05 * power_loss)
+                total_loss = (lda_loss * self.LDA_weight) + (self.SVD_weight * ortho_loss) + (0.25 * gen_loss) + (0.05 * power_loss) + (1.0 * courage_loss)
                 
             scaler.scale(total_loss).backward()
             
@@ -175,18 +189,8 @@ class ScrewdriverTrainer(Training):
             
         return epoch_avg_loss, 0.0
 
-    def _train_joint_epoch(self, tau, scaler):
-        """Trains both the router and generator together
-
-        Args:
-            tau (_type_): Temperature for Gumbel-Softmax, which is typically set to a moderate value during joint training to allow the router to explore different gating configurations while still providing meaningful gradients to the generator, facilitating co-adaptation between the two components.
-            scaler (_type_): GradScaler for mixed precision training, essential for stabilizing the joint training of both the router and generator, as their combined gradients can be more volatile, especially when the generator is producing large weight updates and the router is making hard gating decisions. Proper scaling ensures that both components can learn effectively without one dominating the gradient landscape due to scale differences.
-
-        Returns:
-            _type_: A tuple containing the average generator loss and average router loss for the epoch, allowing us to monitor the performance of both components during joint training and ensure that they are learning effectively together.
-        """
+    def _train_joint_epoch(self, tau, scaler, svd_w=0.5, lda_w=1.0):
         for p in self.model.parameters(): p.requires_grad_(True)
-        
         total_w_loss, total_r_loss = 0.0, 0.0
         
         for batch in self.dataloader:
@@ -199,29 +203,35 @@ class ScrewdriverTrainer(Training):
             self.trunk_optimizer.zero_grad()
             
             with torch.amp.autocast('cuda'):
-                A_pred, B_pred, gate = self.model(A_small, B_small, p_emb, tau=tau, hard=True)
+                # 1. Forward pass (hard=True)
+                A_pred, B_pred, gate, alpha = self.model(A_small, B_small, p_emb, tau=tau, hard=True)
                 
-                target_variance = target_variance / (target_variance.max(dim=-1, keepdim=True)[0] + 1e-8)
-                r_loss = self.router_loss_fn(gate, target_variance)
+                k_val = 3
+                topk_values, topk_indices = torch.topk(gate, k=k_val, dim=-1)
+                mask = torch.zeros_like(gate).scatter_(-1, topk_indices, 1.0)
                 
+                A_pred_masked = A_pred * mask.unsqueeze(-1).unsqueeze(-1)
+                
+                # 3. Component Losses using your specific weights
+                # Router Anchor (Matches Oracle Trace)
+                target_v = target_variance / (target_variance.max(dim=-1, keepdim=True)[0] + 1e-8)
+                r_loss = self.router_loss_fn(gate, target_v)
+                
+                # SVD Anchor (Trace Matching)
                 norm_A = torch.norm(A_target, dim=(-1, -2), keepdim=True) + 1e-8
                 norm_B = torch.norm(B_target, dim=(-1, -2), keepdim=True) + 1e-8
+                gen_loss = self.cyclic_trace(A_target/norm_A, A_pred_masked, B_target/norm_B, B_pred)
 
-                A_target = A_target / norm_A
-                B_target = B_target / norm_B
-
-                # Then call the trace
-                gen_loss = self.cyclic_trace(A_target, A_pred, B_target, B_pred)
+                # LDA Anchor (Boundary Alignment)
+                lda_loss = self._lda_alignment_loss(A_pred_masked, T_lda)
+                
+                # Regularization
                 ortho_loss = self._orthogonal_penalty(A_pred)
+                courage_loss = F.relu(0.5 - alpha.mean())
                 
-                lda_loss = self._lda_alignment_loss(A_pred, T_lda)
-                                                    
-                gen_norm = torch.norm(A_pred) + torch.norm(B_pred)
-                power_loss = torch.exp(-gen_norm)
-                
+            # TOTAL LOSS WITH CONFIGURABLE WEIGHTS
+            total_loss = (self.LDA_weight * lda_loss) + (self.SVD_weight * gen_loss) + (0.1 * ortho_loss) + r_loss + (1.0 * courage_loss)
             
-            # Scale the total combined loss and backpropagate
-            total_loss = gen_loss + (0.1 * ortho_loss) + (0.1 * lda_loss) + (r_loss) + (0.05 * power_loss)
             scaler.scale(total_loss).backward()
     
             # Clip everything

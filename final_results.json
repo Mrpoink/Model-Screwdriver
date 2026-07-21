@@ -1,40 +1,10 @@
 {
-    "version_11": {
+    "version_13": {
         "internal_parameters": [
             {
                 "loop": 1,
-                "beta": 1.8911752700805664,
-                "restore_mag": -0.16119547188282013
-            },
-            {
-                "loop": 2,
-                "beta": 1.8958410024642944,
-                "restore_mag": -0.10175646841526031
-            },
-            {
-                "loop": 3,
-                "beta": 1.9023936986923218,
-                "restore_mag": -0.08944103121757507
-            },
-            {
-                "loop": 4,
-                "beta": 1.9301152229309082,
-                "restore_mag": -0.08065291494131088
-            },
-            {
-                "loop": 5,
-                "beta": 1.9200321435928345,
-                "restore_mag": -0.10251320153474808
-            },
-            {
-                "loop": 6,
-                "beta": 1.973815679550171,
-                "restore_mag": -0.09310948103666306
-            },
-            {
-                "loop": 7,
-                "beta": 1.9728455543518066,
-                "restore_mag": -0.0526588000357151
+                "beta": 1.939251184463501,
+                "restore_mag": -0.1213209331035614
             }
         ],
         "benchmark_statistics": {
@@ -51,80 +21,35 @@
             },
             "finance_sentiment": {
                 "accuracy": {
-                    "mean_improvement": 0.0014285714285714299,
-                    "std_improvement": 0.003779644730092275,
-                    "t_statistic": 1.0000000000000002,
-                    "p_value": 0.35591768374958205,
-                    "is_significant": false,
-                    "overall_result": "insignificantly positive"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "f1_score": {
-                    "mean_improvement": 0.002654930103909714,
-                    "std_improvement": 0.007024284803203974,
-                    "t_statistic": 1.0000000000000002,
-                    "p_value": 0.35591768374958205,
-                    "is_significant": false,
-                    "overall_result": "insignificantly positive"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "ari_score": {
-                    "mean_improvement": 3.2867507139742813e-06,
-                    "std_improvement": 8.695925010639934e-06,
-                    "t_statistic": 0.9999999999999999,
-                    "p_value": 0.3559176837495822,
-                    "is_significant": false,
-                    "overall_result": "insignificantly positive"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 }
             },
             "movie_sentiment": {
                 "accuracy": {
-                    "mean_improvement": 0.0,
-                    "std_improvement": 0.0,
-                    "t_statistic": 0.0,
-                    "p_value": 1.0,
-                    "is_significant": false,
-                    "overall_result": "insignificantly neutral"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "f1_score": {
-                    "mean_improvement": 0.0,
-                    "std_improvement": 0.0,
-                    "t_statistic": 0.0,
-                    "p_value": 1.0,
-                    "is_significant": false,
-                    "overall_result": "insignificantly neutral"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "ari_score": {
-                    "mean_improvement": 0.0,
-                    "std_improvement": 0.0,
-                    "t_statistic": 0.0,
-                    "p_value": 1.0,
-                    "is_significant": false,
-                    "overall_result": "insignificantly neutral"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 }
             },
             "spam_detection": {
                 "accuracy": {
-                    "mean_improvement": 0.0,
-                    "std_improvement": 0.0,
-                    "t_statistic": 0.0,
-                    "p_value": 1.0,
-                    "is_significant": false,
-                    "overall_result": "insignificantly neutral"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "f1_score": {
-                    "mean_improvement": 0.0,
-                    "std_improvement": 0.0,
-                    "t_statistic": 0.0,
-                    "p_value": 1.0,
-                    "is_significant": false,
-                    "overall_result": "insignificantly neutral"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "ari_score": {
-                    "mean_improvement": 0.0004306596401890366,
-                    "std_improvement": 0.0011394183076527484,
-                    "t_statistic": 0.9999999999999999,
-                    "p_value": 0.3559176837495822,
-                    "is_significant": false,
-                    "overall_result": "insignificantly positive"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 }
             },
             "sst2_sentiment": {
@@ -140,54 +65,24 @@
             },
             "subjectivity": {
                 "accuracy": {
-                    "mean_improvement": 0.0,
-                    "std_improvement": 0.0,
-                    "t_statistic": 0.0,
-                    "p_value": 1.0,
-                    "is_significant": false,
-                    "overall_result": "insignificantly neutral"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "f1_score": {
-                    "mean_improvement": 0.0,
-                    "std_improvement": 0.0,
-                    "t_statistic": 0.0,
-                    "p_value": 1.0,
-                    "is_significant": false,
-                    "overall_result": "insignificantly neutral"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "ari_score": {
-                    "mean_improvement": -0.0003221750633039825,
-                    "std_improvement": 0.0008523950961288292,
-                    "t_statistic": -1.0,
-                    "p_value": 0.3559176837495822,
-                    "is_significant": false,
-                    "overall_result": "insignificantly negative"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 }
             },
             "tweet_emotion": {
                 "accuracy": {
-                    "mean_improvement": 0.0,
-                    "std_improvement": 0.0,
-                    "t_statistic": 0.0,
-                    "p_value": 1.0,
-                    "is_significant": false,
-                    "overall_result": "insignificantly neutral"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "f1_score": {
-                    "mean_improvement": -0.00016449497346507754,
-                    "std_improvement": 0.000435212791708764,
-                    "t_statistic": -0.9999999999999999,
-                    "p_value": 0.3559176837495822,
-                    "is_significant": false,
-                    "overall_result": "insignificantly negative"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 },
                 "ari_score": {
-                    "mean_improvement": -0.0015348852426600678,
-                    "std_improvement": 0.0033650277309217537,
-                    "t_statistic": -1.2068027272955613,
-                    "p_value": 0.27292393389237757,
-                    "is_significant": false,
-                    "overall_result": "insignificantly negative"
+                    "error": "Not enough data points for a t-test (needs >= 2)."
                 }
             },
             "tweet_hate_speech": {
@@ -226,54 +121,6 @@
         },
         "rank_statistics": {
             "Loop_1": {
-                "mean_improvement": 0.0037169021454735995,
-                "std_improvement": 0.00831124586299378,
-                "t_statistic": 1.0,
-                "p_value": 0.37390096630005887,
-                "is_significant": false,
-                "overall_result": "insignificantly positive"
-            },
-            "Loop_2": {
-                "mean_improvement": 0.0,
-                "std_improvement": 0.0,
-                "t_statistic": 0.0,
-                "p_value": 1.0,
-                "is_significant": false,
-                "overall_result": "insignificantly neutral"
-            },
-            "Loop_3": {
-                "mean_improvement": 0.0,
-                "std_improvement": 0.0,
-                "t_statistic": 0.0,
-                "p_value": 1.0,
-                "is_significant": false,
-                "overall_result": "insignificantly neutral"
-            },
-            "Loop_4": {
-                "mean_improvement": 0.0,
-                "std_improvement": 0.0,
-                "t_statistic": 0.0,
-                "p_value": 1.0,
-                "is_significant": false,
-                "overall_result": "insignificantly neutral"
-            },
-            "Loop_5": {
-                "mean_improvement": -0.00023029296285110857,
-                "std_improvement": 0.0005149507196749126,
-                "t_statistic": -1.0,
-                "p_value": 0.37390096630005887,
-                "is_significant": false,
-                "overall_result": "insignificantly negative"
-            },
-            "Loop_6": {
-                "mean_improvement": 0.0,
-                "std_improvement": 0.0,
-                "t_statistic": 0.0,
-                "p_value": 1.0,
-                "is_significant": false,
-                "overall_result": "insignificantly neutral"
-            },
-            "Loop_7": {
                 "mean_improvement": 0.0,
                 "std_improvement": 0.0,
                 "t_statistic": 0.0,
@@ -283,64 +130,568 @@
             }
         }
     },
-    "version_12": {
+    "version_14": {
         "internal_parameters": [
             {
                 "loop": 1,
-                "beta": 1.8911752700805664,
-                "restore_mag": -0.16119547188282013
-            },
-            {
-                "loop": 2,
-                "beta": 1.8958410024642944,
-                "restore_mag": -0.10175646841526031
-            },
-            {
-                "loop": 3,
-                "beta": 1.9018679857254028,
-                "restore_mag": -0.09846095740795135
-            },
-            {
-                "loop": 4,
-                "beta": 1.9475891590118408,
-                "restore_mag": -0.09183338284492493
-            },
-            {
-                "loop": 5,
-                "beta": 1.9154713153839111,
-                "restore_mag": -0.10265729576349258
-            },
-            {
-                "loop": 6,
-                "beta": 1.9638140201568604,
-                "restore_mag": -0.09308267384767532
+                "beta": 1.8543375730514526,
+                "restore_mag": -0.14044325053691864
             }
         ],
         "benchmark_statistics": {
             "banking_intent": {
                 "accuracy": {
-                    "mean_improvement": 0.001666666666666668,
-                    "std_improvement": 0.004082482904638633,
-                    "t_statistic": 1.0,
-                    "p_value": 0.3632174676491229,
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "f1_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                },
+                "ari_score": {
+                    "error": "Not enough data points for a t-test (needs >= 2)."
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": 0.0009456822489938177,
+                "std_improvement": 0.005091422349428529,
+                "t_statistic": 0.5873623605290968,
+                "p_value": 0.5713998059406196,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            }
+        }
+    },
+    "version_15": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 1.3615049123764038,
+                "restore_mag": -0.04553605243563652
+            },
+            {
+                "loop": 1,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            },
+            {
+                "loop": 2,
+                "beta": 1.3615049123764038,
+                "restore_mag": -0.04553605243563652
+            },
+            {
+                "loop": 2,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            },
+            {
+                "loop": 3,
+                "beta": 1.3615049123764038,
+                "restore_mag": -0.04553605243563652
+            },
+            {
+                "loop": 3,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            },
+            {
+                "loop": 4,
+                "beta": 1.3615049123764038,
+                "restore_mag": -0.04553605243563652
+            },
+            {
+                "loop": 4,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            },
+            {
+                "loop": 5,
+                "beta": 1.3615049123764038,
+                "restore_mag": -0.04553605243563652
+            },
+            {
+                "loop": 5,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": 0.0005000000000000004,
+                    "std_improvement": 0.00497214463005877,
+                    "t_statistic": 0.317999364001908,
+                    "p_value": 0.757740072772955,
                     "is_significant": false,
                     "overall_result": "insignificantly positive"
                 },
                 "f1_score": {
-                    "mean_improvement": 0.0014957264957264904,
-                    "std_improvement": 0.0036637667092910653,
-                    "t_statistic": 1.0,
-                    "p_value": 0.3632174676491229,
+                    "mean_improvement": 0.00029361336678611626,
+                    "std_improvement": 0.00512770636842801,
+                    "t_statistic": 0.18107257393507967,
+                    "p_value": 0.8603227072450099,
                     "is_significant": false,
                     "overall_result": "insignificantly positive"
                 },
                 "ari_score": {
-                    "mean_improvement": -4.119376765618412e-05,
-                    "std_improvement": 0.004762461603828612,
-                    "t_statistic": -0.02118730180612868,
-                    "p_value": 0.9839157610129124,
+                    "mean_improvement": -0.00023088162684048902,
+                    "std_improvement": 0.001692568783753965,
+                    "t_statistic": -0.4313631550510393,
+                    "p_value": 0.67635260772973,
                     "is_significant": false,
                     "overall_result": "insignificantly negative"
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0010000000000000009,
+                    "std_improvement": 0.002108185106778922,
+                    "t_statistic": 1.5,
+                    "p_value": 0.16785065605707505,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0015092374789250963,
+                    "std_improvement": 0.0032834885171478174,
+                    "t_statistic": 1.4535235736531191,
+                    "p_value": 0.18004121459128422,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.00015850808497204217,
+                    "std_improvement": 0.0005012465760631602,
+                    "t_statistic": 1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0005000000000000004,
+                    "std_improvement": 0.001581138830084191,
+                    "t_statistic": 1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.000509126218688083,
+                    "std_improvement": 0.0016099984675633256,
+                    "t_statistic": 1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 9.76780772551319e-05,
+                    "std_improvement": 0.0001572889398132689,
+                    "t_statistic": 1.9638075122052991,
+                    "p_value": 0.08114621281000098,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "mean_improvement": 0.0013513513513513597,
+                    "std_improvement": 0.0028488987929445033,
+                    "t_statistic": 1.5,
+                    "p_value": 0.16785065605707505,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0013576341891341158,
+                    "std_improvement": 0.002862301054156962,
+                    "t_statistic": 1.4999177884326755,
+                    "p_value": 0.1678715638148054,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "mean_improvement": -0.0005000000000000004,
+                    "std_improvement": 0.001581138830084191,
+                    "t_statistic": -1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0005052124782730872,
+                    "std_improvement": 0.001597622133681286,
+                    "t_statistic": -1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 7.812244181841267e-05,
+                    "std_improvement": 0.0011359023288998276,
+                    "t_statistic": 0.2174877594972839,
+                    "p_value": 0.8326789155899075,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "mean_improvement": 1.1102230246251566e-17,
+                    "std_improvement": 0.00888888888888889,
+                    "t_statistic": 3.9496876521487886e-15,
+                    "p_value": 0.9999999999999969,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.00020508264113827112,
+                    "std_improvement": 0.007410002739867272,
+                    "t_statistic": 0.08752064976584609,
+                    "p_value": 0.9321740649923803,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0002516542596082283,
+                    "std_improvement": 0.0010174176544505693,
+                    "t_statistic": 0.7821769553183799,
+                    "p_value": 0.45419636770803495,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "mean_improvement": 0.0030000000000000027,
+                    "std_improvement": 0.0034960294939005085,
+                    "t_statistic": 2.7136021011998723,
+                    "p_value": 0.023856384540122053,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0032250907366597526,
+                    "std_improvement": 0.00395192708005574,
+                    "t_statistic": 2.5806732214328383,
+                    "p_value": 0.029663843851093875,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 3.937860075506386e-05,
+                    "std_improvement": 0.0001411571846856672,
+                    "t_statistic": 0.8821801719390074,
+                    "p_value": 0.4006269606394716,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 4.1000028714144324e-05,
+                    "std_improvement": 0.00012965347486900068,
+                    "t_statistic": 1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.00013011297897582932,
+                    "std_improvement": 0.00023061094328122195,
+                    "t_statistic": -1.7841883861143142,
+                    "p_value": 0.10805896997047171,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "mean_improvement": -0.0005000000000000004,
+                    "std_improvement": 0.001581138830084191,
+                    "t_statistic": -1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.00038127622873385114,
+                    "std_improvement": 0.0012057013004783065,
+                    "t_statistic": -1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -8.194019077205134e-06,
+                    "std_improvement": 1.8051957783095914e-05,
+                    "t_statistic": -1.435399073395985,
+                    "p_value": 0.18500051011624688,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": 0.0009428152284965518,
+                "std_improvement": 0.004225691040514703,
+                "t_statistic": 0.9978007956225314,
+                "p_value": 0.3309148245927544,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_2": {
+                "mean_improvement": -0.0001831070963847048,
+                "std_improvement": 0.003747308866919126,
+                "t_statistic": -0.218524775629413,
+                "p_value": 0.8293503284131792,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_3": {
+                "mean_improvement": 0.0013408604483049146,
+                "std_improvement": 0.0036414049605574253,
+                "t_statistic": 1.646757305615171,
+                "p_value": 0.11604815807252333,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_4": {
+                "mean_improvement": 0.0007308733172913196,
+                "std_improvement": 0.0028943089553946444,
+                "t_statistic": 1.1293075104218275,
+                "p_value": 0.27282499263514903,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_5": {
+                "mean_improvement": 0.00029570607881123924,
+                "std_improvement": 0.002998052848044512,
+                "t_statistic": 0.4410988912441106,
+                "p_value": 0.6641198192814793,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            }
+        }
+    },
+    "version_16": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            },
+            {
+                "loop": 2,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            },
+            {
+                "loop": 2,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            },
+            {
+                "loop": 3,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            },
+            {
+                "loop": 3,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            },
+            {
+                "loop": 4,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            },
+            {
+                "loop": 4,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            },
+            {
+                "loop": 5,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            },
+            {
+                "loop": 5,
+                "beta": 1.1321767568588257,
+                "restore_mag": -1.0953762531280518
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
                 }
             },
             "finance_sentiment": {
@@ -361,12 +712,12 @@
                     "overall_result": "insignificantly neutral"
                 },
                 "ari_score": {
-                    "mean_improvement": -0.0007326044190595071,
-                    "std_improvement": 0.0011351432518324708,
-                    "t_statistic": -1.5808639192516054,
-                    "p_value": 0.17474966679005302,
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
                     "is_significant": false,
-                    "overall_result": "insignificantly negative"
+                    "overall_result": "insignificantly neutral"
                 }
             },
             "movie_sentiment": {
@@ -413,12 +764,12 @@
                     "overall_result": "insignificantly neutral"
                 },
                 "ari_score": {
-                    "mean_improvement": 0.0004967033760261372,
-                    "std_improvement": 0.0007694896025367334,
-                    "t_statistic": 1.5811387454370687,
-                    "p_value": 0.17468783330566925,
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
                     "is_significant": false,
-                    "overall_result": "insignificantly positive"
+                    "overall_result": "insignificantly neutral"
                 }
             },
             "sst2_sentiment": {
@@ -440,7 +791,7 @@
                 },
                 "ari_score": {
                     "mean_improvement": 0.0,
-                    "std_improvement": 5.112422634012349e-06,
+                    "std_improvement": 0.0,
                     "t_statistic": 0.0,
                     "p_value": 1.0,
                     "is_significant": false,
@@ -466,7 +817,7 @@
                 },
                 "ari_score": {
                     "mean_improvement": 0.0,
-                    "std_improvement": 0.0014263298074893244,
+                    "std_improvement": 0.0,
                     "t_statistic": 0.0,
                     "p_value": 1.0,
                     "is_significant": false,
@@ -483,12 +834,12 @@
                     "overall_result": "insignificantly neutral"
                 },
                 "f1_score": {
-                    "mean_improvement": 6.284565108094498e-05,
-                    "std_improvement": 0.00015393977770130528,
-                    "t_statistic": 1.0,
-                    "p_value": 0.3632174676491229,
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
                     "is_significant": false,
-                    "overall_result": "insignificantly positive"
+                    "overall_result": "insignificantly neutral"
                 },
                 "ari_score": {
                     "mean_improvement": 0.0,
@@ -527,20 +878,20 @@
             },
             "tweet_irony": {
                 "accuracy": {
-                    "mean_improvement": 0.003333333333333336,
-                    "std_improvement": 0.005163977794943227,
-                    "t_statistic": 1.5811388300841895,
-                    "p_value": 0.1746878142641195,
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
                     "is_significant": false,
-                    "overall_result": "insignificantly positive"
+                    "overall_result": "insignificantly neutral"
                 },
                 "f1_score": {
-                    "mean_improvement": 0.0033171979342033384,
-                    "std_improvement": 0.005146961943073656,
-                    "t_statistic": 1.5786870788013414,
-                    "p_value": 0.17524019684161213,
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
                     "is_significant": false,
-                    "overall_result": "insignificantly positive"
+                    "overall_result": "insignificantly neutral"
                 },
                 "ari_score": {
                     "mean_improvement": 0.0,
@@ -569,12 +920,12 @@
                     "overall_result": "insignificantly neutral"
                 },
                 "ari_score": {
-                    "mean_improvement": -3.6519983357116126e-06,
-                    "std_improvement": 8.945532463986832e-06,
-                    "t_statistic": -0.9999999999999999,
-                    "p_value": 0.3632174676491228,
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
                     "is_significant": false,
-                    "overall_result": "insignificantly negative"
+                    "overall_result": "insignificantly neutral"
                 }
             }
         },
@@ -604,28 +955,2376 @@
                 "overall_result": "insignificantly neutral"
             },
             "Loop_4": {
-                "mean_improvement": 0.0009498570292707953,
-                "std_improvement": 0.0030037116640169383,
-                "t_statistic": 1.0000000000000002,
-                "p_value": 0.3434363961379133,
+                "mean_improvement": 0.0,
+                "std_improvement": 0.0,
+                "t_statistic": 0.0,
+                "p_value": 1.0,
+                "is_significant": false,
+                "overall_result": "insignificantly neutral"
+            },
+            "Loop_5": {
+                "mean_improvement": 0.0,
+                "std_improvement": 0.0,
+                "t_statistic": 0.0,
+                "p_value": 1.0,
+                "is_significant": false,
+                "overall_result": "insignificantly neutral"
+            }
+        }
+    },
+    "version_17": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 1.1585609912872314,
+                "restore_mag": -1.2572832107543945
+            },
+            {
+                "loop": 1,
+                "beta": 1.1264491081237793,
+                "restore_mag": -1.262824296951294
+            },
+            {
+                "loop": 2,
+                "beta": 1.1585609912872314,
+                "restore_mag": -1.2572832107543945
+            },
+            {
+                "loop": 2,
+                "beta": 1.1264491081237793,
+                "restore_mag": -1.262824296951294
+            },
+            {
+                "loop": 3,
+                "beta": 1.1585609912872314,
+                "restore_mag": -1.2572832107543945
+            },
+            {
+                "loop": 3,
+                "beta": 1.1264491081237793,
+                "restore_mag": -1.262824296951294
+            },
+            {
+                "loop": 4,
+                "beta": 1.1585609912872314,
+                "restore_mag": -1.2572832107543945
+            },
+            {
+                "loop": 4,
+                "beta": 1.1264491081237793,
+                "restore_mag": -1.262824296951294
+            },
+            {
+                "loop": 5,
+                "beta": 1.1585609912872314,
+                "restore_mag": -1.2572832107543945
+            },
+            {
+                "loop": 5,
+                "beta": 1.1264491081237793,
+                "restore_mag": -1.262824296951294
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": 0.002499999999999991,
+                    "std_improvement": 0.008897565210026069,
+                    "t_statistic": 0.8885233166386377,
+                    "p_value": 0.3973845388449235,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0026953492328105288,
+                    "std_improvement": 0.00976934679695514,
+                    "t_statistic": 0.8724680208839815,
+                    "p_value": 0.40562757166482594,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.00047949896594826557,
+                    "std_improvement": 0.0032739603989190825,
+                    "t_statistic": 0.4631420919424245,
+                    "p_value": 0.6542577785595453,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.0005000000000000004,
+                    "std_improvement": 0.005502524673073063,
+                    "t_statistic": -0.2873478855663454,
+                    "p_value": 0.7803523356242351,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0005919274512581673,
+                    "std_improvement": 0.007901549329417995,
+                    "t_statistic": -0.236895180617949,
+                    "p_value": 0.8180422025825241,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0016923620577043066,
+                    "std_improvement": 0.001941642453843549,
+                    "t_statistic": 2.7562843598732636,
+                    "p_value": 0.022246944099993383,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.0005000000000000004,
+                    "std_improvement": 0.001581138830084191,
+                    "t_statistic": -1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0005052677731505195,
+                    "std_improvement": 0.0015977969914369122,
+                    "t_statistic": -1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0002624016341686901,
+                    "std_improvement": 0.00013829780428722073,
+                    "t_statistic": 6.0,
+                    "p_value": 0.00020249932206764079,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "mean_improvement": -0.0006756756756756688,
+                    "std_improvement": 0.0021366740947083426,
+                    "t_statistic": -1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0006699100019802895,
+                    "std_improvement": 0.002118441433585624,
+                    "t_statistic": -1.0,
+                    "p_value": 0.3434363961379136,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 9.790389130646428e-05,
+                    "std_improvement": 0.0003095992883219852,
+                    "t_statistic": 0.9999999999999999,
+                    "p_value": 0.3434363961379134,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.0011428571428571343,
+                    "std_improvement": 0.0024093544077473184,
+                    "t_statistic": -1.5,
+                    "p_value": 0.16785065605707505,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0011366207946237772,
+                    "std_improvement": 0.0023962097529904606,
+                    "t_statistic": -1.4999982962409348,
+                    "p_value": 0.16785108932785514,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.00016980700573903645,
+                    "std_improvement": 0.0004754369173639391,
+                    "t_statistic": -1.1294387986652534,
+                    "p_value": 0.28791564646911993,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "mean_improvement": 0.0010000000000000009,
+                    "std_improvement": 0.002108185106778922,
+                    "t_statistic": 1.5,
+                    "p_value": 0.16785065605707505,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0010145279137292352,
+                    "std_improvement": 0.002138818423378797,
+                    "t_statistic": 1.4999959426826943,
+                    "p_value": 0.16785168784603463,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.00020433073755527428,
+                    "std_improvement": 0.0006797416921810286,
+                    "t_statistic": 0.9505824552022466,
+                    "p_value": 0.3666437320170849,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "mean_improvement": -0.001333333333333331,
+                    "std_improvement": 0.004216370213557831,
+                    "t_statistic": -1.0000000000000002,
+                    "p_value": 0.3434363961379133,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.00024561549757260435,
+                    "std_improvement": 0.0030661620035088892,
+                    "t_statistic": -0.253314860752998,
+                    "p_value": 0.8057164410735611,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0005912331332507008,
+                    "std_improvement": 0.0031288360124662727,
+                    "t_statistic": -0.5975523555024281,
+                    "p_value": 0.5648685817330971,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0033333333333333366,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": -8.298513524571672e-05,
+                    "std_improvement": 0.002867204100370221,
+                    "t_statistic": -0.09152541295532358,
+                    "p_value": 0.9290798925770202,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 7.324104694539553e-05,
+                    "std_improvement": 0.00018942853080765437,
+                    "t_statistic": 1.2226697085981357,
+                    "p_value": 0.25250548584586624,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "mean_improvement": -0.003664921465968596,
+                    "std_improvement": 0.006070690098054488,
+                    "t_statistic": -1.9090909090909114,
+                    "p_value": 0.08859039531146594,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.003956090677503299,
+                    "std_improvement": 0.006559886142768463,
+                    "t_statistic": -1.90708449793145,
+                    "p_value": 0.08887527457807627,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -3.544062328131839e-05,
+                    "std_improvement": 0.0006890785899729013,
+                    "t_statistic": -0.16264195825524616,
+                    "p_value": 0.8743935378357821,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "mean_improvement": -0.0004999999999999894,
+                    "std_improvement": 0.0036893239368630975,
+                    "t_statistic": -0.4285714285714208,
+                    "p_value": 0.678309741805585,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.00033237176665008584,
+                    "std_improvement": 0.0029350650592782127,
+                    "t_statistic": -0.3581017085892935,
+                    "p_value": 0.7285224696332442,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -4.122139135757539e-06,
+                    "std_improvement": 3.2458817743504394e-05,
+                    "t_statistic": -0.40159652776387605,
+                    "p_value": 0.6973499668044448,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": -0.001810606627650102,
+                "std_improvement": 0.004994172245859081,
+                "t_statistic": -1.6213455606358826,
+                "p_value": 0.12142099000477226,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_2": {
+                "mean_improvement": -0.00048211658576808035,
+                "std_improvement": 0.0021138813573134438,
+                "t_statistic": -1.0199678001111998,
+                "p_value": 0.32055628350915166,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_3": {
+                "mean_improvement": 0.001617543077846262,
+                "std_improvement": 0.008430679306813498,
+                "t_statistic": 0.8580414808745824,
+                "p_value": 0.4015643197917421,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_4": {
+                "mean_improvement": -0.0012390378595768137,
+                "std_improvement": 0.0038618338063895,
+                "t_statistic": -1.4348483231596412,
+                "p_value": 0.16758699999122312,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_5": {
+                "mean_improvement": 8.762019426386547e-06,
+                "std_improvement": 0.002506184879812602,
+                "t_statistic": 0.015635295875728886,
+                "p_value": 0.9876883639593401,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            }
+        }
+    },
+    "version_18": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            },
+            {
+                "loop": 2,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            },
+            {
+                "loop": 3,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            },
+            {
+                "loop": 4,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            },
+            {
+                "loop": 5,
+                "beta": 2.0,
+                "restore_mag": -0.10000000149011612
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": -0.011999999999999988,
+                    "std_improvement": 0.0075828754440515275,
+                    "t_statistic": -3.5386069477175384,
+                    "p_value": 0.02404352879937363,
+                    "is_significant": true,
+                    "overall_result": "significantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.011290225250139119,
+                    "std_improvement": 0.009732502802297654,
+                    "t_statistic": -2.5939587846443377,
+                    "p_value": 0.06043130151766591,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.002470462905125057,
+                    "std_improvement": 0.0013495757997981494,
+                    "t_statistic": 4.093229141021543,
+                    "p_value": 0.014935572038426454,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.003999999999999981,
+                    "std_improvement": 0.008944271909999163,
+                    "t_statistic": -0.9999999999999948,
+                    "p_value": 0.37390096630006103,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.008348844274354427,
+                    "std_improvement": 0.015023026480348029,
+                    "t_statistic": -1.2426646092541482,
+                    "p_value": 0.2818620600647218,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0027927935584676654,
+                    "std_improvement": 0.004102440031204107,
+                    "t_statistic": -1.5222346204593513,
+                    "p_value": 0.20260797207405795,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0040000000000000036,
+                    "std_improvement": 0.007416198487095669,
+                    "t_statistic": 1.2060453783110545,
+                    "p_value": 0.2942563680244263,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.003961895016079286,
+                    "std_improvement": 0.007530030647383149,
+                    "t_statistic": 1.1764980769035285,
+                    "p_value": 0.30462968426435366,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0006208796250332263,
+                    "std_improvement": 0.0003667986361949903,
+                    "t_statistic": 3.7849896657762865,
+                    "p_value": 0.01935229872593531,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "mean_improvement": 0.004054054054054035,
+                    "std_improvement": 0.00906514044932343,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.004074872863493439,
+                    "std_improvement": 0.009111692722440551,
+                    "t_statistic": 1.0000000000000002,
+                    "p_value": 0.3739009663000589,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0060910684212482115,
+                    "std_improvement": 0.0,
+                    "t_statistic": Infinity,
+                    "p_value": 0.0,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.002285714285714313,
+                    "std_improvement": 0.003129843185743844,
+                    "t_statistic": -1.632993161855452,
+                    "p_value": 0.17780780835622137,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0022928370459426974,
+                    "std_improvement": 0.003140158953012461,
+                    "t_statistic": -1.632700628463165,
+                    "p_value": 0.17786900007293535,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.000228655685270842,
+                    "std_improvement": 0.00032213681336616787,
+                    "t_statistic": -1.5871817019752572,
+                    "p_value": 0.18766220446973675,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "mean_improvement": -0.0030000000000000027,
+                    "std_improvement": 0.004472135954999583,
+                    "t_statistic": -1.5,
+                    "p_value": 0.208,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.003025066970074386,
+                    "std_improvement": 0.004537833622057728,
+                    "t_statistic": -1.490635387929522,
+                    "p_value": 0.21031441928645578,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.006088302283359126,
+                    "std_improvement": 0.013972397310520156,
+                    "t_statistic": -0.9743394401551972,
+                    "p_value": 0.3850595054613681,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "mean_improvement": -0.00800000000000003,
+                    "std_improvement": 0.03476907949441415,
+                    "t_statistic": -0.5144957554275281,
+                    "p_value": 0.634027161196276,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.010210551119073985,
+                    "std_improvement": 0.024642089329327287,
+                    "t_statistic": -0.9265239681934578,
+                    "p_value": 0.4066154080619478,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0027563769929884346,
+                    "std_improvement": 0.002293949790643766,
+                    "t_statistic": -2.6868270408869375,
+                    "p_value": 0.05483834525644834,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "mean_improvement": -0.012999999999999989,
+                    "std_improvement": 0.011510864433221343,
+                    "t_statistic": -2.5253432421288835,
+                    "p_value": 0.06498591034212085,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.01302257550478687,
+                    "std_improvement": 0.011886335925314621,
+                    "t_statistic": -2.4498183673919947,
+                    "p_value": 0.07045906107439852,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0009716074331854027,
+                    "std_improvement": 0.00026143583408678957,
+                    "t_statistic": -8.31018546342583,
+                    "p_value": 0.0011452619549827227,
+                    "is_significant": true,
+                    "overall_result": "significantly negative"
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "mean_improvement": -0.00628272251308899,
+                    "std_improvement": 0.006826389953091791,
+                    "t_statistic": -2.0579830217100974,
+                    "p_value": 0.10870095132492465,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.006840217557835082,
+                    "std_improvement": 0.007139304519720105,
+                    "t_statistic": -2.14239235740101,
+                    "p_value": 0.09882191359973458,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0007789557632760579,
+                    "std_improvement": 0.0012534718064895315,
+                    "t_statistic": -1.3895789511441607,
+                    "p_value": 0.23700241230537292,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "mean_improvement": 0.006000000000000005,
+                    "std_improvement": 0.013874436925511621,
+                    "t_statistic": 0.9669875568304563,
+                    "p_value": 0.38830897227566386,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.010298309738860789,
+                    "std_improvement": 0.017108775456694137,
+                    "t_statistic": 1.3459596034636594,
+                    "p_value": 0.2495391519568235,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.00020033675748453448,
+                    "std_improvement": 3.160398290117009e-05,
+                    "t_statistic": 14.174371930530425,
+                    "p_value": 0.00014383379962018168,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": -0.0035130306607790486,
+                "std_improvement": 0.01323657169285067,
+                "t_statistic": -0.8392791302651599,
+                "p_value": 0.4230447445615705,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_2": {
+                "mean_improvement": 0.0036796074219895224,
+                "std_improvement": 0.019556731871559565,
+                "t_statistic": 0.5949838871426585,
+                "p_value": 0.5665108503589608,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_3": {
+                "mean_improvement": 0.00011418105070689632,
+                "std_improvement": 0.009532488180903147,
+                "t_statistic": 0.037878062790397474,
+                "p_value": 0.9706117868199071,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_4": {
+                "mean_improvement": -0.007910778888733544,
+                "std_improvement": 0.011578137292966218,
+                "t_statistic": -2.160630740626226,
+                "p_value": 0.05900684894392056,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_5": {
+                "mean_improvement": -0.010717598975070353,
+                "std_improvement": 0.008214010959515234,
+                "t_statistic": -4.126123519502669,
+                "p_value": 0.002574322402630262,
+                "is_significant": true,
+                "overall_result": "significantly negative"
+            }
+        }
+    },
+    "version_19": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 1.2272659540176392,
+                "restore_mag": -0.39473408460617065
+            },
+            {
+                "loop": 2,
+                "beta": 1.2272659540176392,
+                "restore_mag": -0.39473408460617065
+            },
+            {
+                "loop": 3,
+                "beta": 1.2272659540176392,
+                "restore_mag": -0.39473408460617065
+            },
+            {
+                "loop": 4,
+                "beta": 1.2272659540176392,
+                "restore_mag": -0.39473408460617065
+            },
+            {
+                "loop": 5,
+                "beta": 1.2272659540176392,
+                "restore_mag": -0.39473408460617065
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": -0.0010000000000000009,
+                    "std_improvement": 0.0022360679774997916,
+                    "t_statistic": -1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0013582878765541206,
+                    "std_improvement": 0.0021215294069359338,
+                    "t_statistic": -1.4316200449822825,
+                    "p_value": 0.22551052211582837,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -5.084461350196579e-07,
+                    "std_improvement": 0.0011819921715891517,
+                    "t_statistic": -0.0009618677247857214,
+                    "p_value": 0.9992785993454592,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.0010000000000000009,
+                    "std_improvement": 0.004183300132670382,
+                    "t_statistic": -0.5345224838248488,
+                    "p_value": 0.6213082950374971,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0023593264964617998,
+                    "std_improvement": 0.008599018570636037,
+                    "t_statistic": -0.6135135520255988,
+                    "p_value": 0.5727084641737954,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.000648044969266462,
+                    "std_improvement": 0.0007210059139449199,
+                    "t_statistic": 2.0097929513893984,
+                    "p_value": 0.11482606380814903,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": 6.316369479345915e-05,
+                    "std_improvement": 0.0005302377464528919,
+                    "t_statistic": 0.2663679004617456,
+                    "p_value": 0.8031231161950994,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.002285714285714313,
+                    "std_improvement": 0.0031298431857438437,
+                    "t_statistic": -1.6329931618554523,
+                    "p_value": 0.17780780835622123,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.002341648211695424,
+                    "std_improvement": 0.003207176978239726,
+                    "t_statistic": -1.6326147937166957,
+                    "p_value": 0.17788695902291413,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "mean_improvement": 0.0010000000000000009,
+                    "std_improvement": 0.0022360679774997916,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0009922231601582343,
+                    "std_improvement": 0.0022186784349634728,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.00011667153247099624,
+                    "std_improvement": 0.0008928611360682825,
+                    "t_statistic": -0.2921904281700868,
+                    "p_value": 0.7846695645283212,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "mean_improvement": -0.002666666666666662,
+                    "std_improvement": 0.005962847939999428,
+                    "t_statistic": -1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0018148779704843855,
+                    "std_improvement": 0.004058190512869942,
+                    "t_statistic": -1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0001403692466289278,
+                    "std_improvement": 0.00025604637447337083,
+                    "t_statistic": 1.225852848173639,
+                    "p_value": 0.28748953514331815,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "mean_improvement": 0.0010000000000000009,
+                    "std_improvement": 0.0022360679774997916,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0011763992480747331,
+                    "std_improvement": 0.002630508687374742,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -6.877144178421463e-05,
+                    "std_improvement": 9.448615864793235e-05,
+                    "t_statistic": -1.6275147697893895,
+                    "p_value": 0.17895741685022204,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "mean_improvement": -0.002094240837696315,
+                    "std_improvement": 0.002867657369136968,
+                    "t_statistic": -1.6329931618554518,
+                    "p_value": 0.17780780835622137,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0018265015887860114,
+                    "std_improvement": 0.002743956623401,
+                    "t_statistic": -1.488427943323224,
+                    "p_value": 0.21086377209132845,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "mean_improvement": 0.0010000000000000009,
+                    "std_improvement": 0.005477225575051666,
+                    "t_statistic": 0.4082482904638631,
+                    "p_value": 0.7040000000000001,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 3.94950087852175e-05,
+                    "std_improvement": 0.005995905652344732,
+                    "t_statistic": 0.014728971657711499,
+                    "p_value": 0.9889537705003946,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 1.4554316887838755e-05,
+                    "std_improvement": 3.820186691096548e-05,
+                    "t_statistic": 0.8519071071350984,
+                    "p_value": 0.44226594787966045,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": -0.000991511381184773,
+                "std_improvement": 0.0031354342905233023,
+                "t_statistic": -1.0,
+                "p_value": 0.3434363961379136,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_2": {
+                "mean_improvement": -0.0009600465264730018,
+                "std_improvement": 0.002024038542806588,
+                "t_statistic": -1.4999386717103294,
+                "p_value": 0.16786625263566876,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_3": {
+                "mean_improvement": -0.0013534676401666056,
+                "std_improvement": 0.004571078635541259,
+                "t_statistic": -0.9363305301688108,
+                "p_value": 0.3735458364134103,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_4": {
+                "mean_improvement": -0.0008304239125727531,
+                "std_improvement": 0.0035246840752877527,
+                "t_statistic": -0.7450401031996178,
+                "p_value": 0.4752526530410324,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_5": {
+                "mean_improvement": 0.00038918709691535545,
+                "std_improvement": 0.005583385292099619,
+                "t_statistic": 0.2204249926908422,
+                "p_value": 0.8304591731162874,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            }
+        }
+    },
+    "version_20": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 1.1646333932876587,
+                "restore_mag": -0.3618985414505005
+            },
+            {
+                "loop": 2,
+                "beta": 1.1646333932876587,
+                "restore_mag": -0.3618985414505005
+            },
+            {
+                "loop": 3,
+                "beta": 1.1646333932876587,
+                "restore_mag": -0.3618985414505005
+            },
+            {
+                "loop": 4,
+                "beta": 1.1646333932876587,
+                "restore_mag": -0.3618985414505005
+            },
+            {
+                "loop": 5,
+                "beta": 1.1646333932876587,
+                "restore_mag": -0.3618985414505005
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": 0.0030000000000000027,
+                    "std_improvement": 0.002738612787525833,
+                    "t_statistic": 2.4494897427831783,
+                    "p_value": 0.07048399691021992,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0040985779957916305,
+                    "std_improvement": 0.003575521785888859,
+                    "t_statistic": 2.563178064204307,
+                    "p_value": 0.062427683061272894,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0006486781940736811,
+                    "std_improvement": 0.0027103724983812126,
+                    "t_statistic": 0.5351620629034813,
+                    "p_value": 0.6209046860594808,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0008113552025122622,
+                    "std_improvement": 0.000695686783463839,
+                    "t_statistic": -2.6078479997598354,
+                    "p_value": 0.05955452323253502,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0010000000000000009,
+                    "std_improvement": 0.004183300132670382,
+                    "t_statistic": 0.5345224838248488,
+                    "p_value": 0.6213082950374971,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0009150078260226513,
+                    "std_improvement": 0.00417919032518448,
+                    "t_statistic": 0.48957322824024124,
+                    "p_value": 0.6500707891872681,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.00038652914259662606,
+                    "std_improvement": 0.00014702696011181197,
+                    "t_statistic": 5.878550692155188,
+                    "p_value": 0.004184181738055705,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "mean_improvement": -2.2204460492503132e-17,
+                    "std_improvement": 0.004777748521530717,
+                    "t_statistic": -1.0392067066987055e-14,
+                    "p_value": 0.9999999999999922,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -2.186971849216235e-06,
+                    "std_improvement": 0.004740846054217211,
+                    "t_statistic": -0.0010315073857704866,
+                    "p_value": 0.9992263696321614,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0022857142857142685,
+                    "std_improvement": 0.0031298431857437834,
+                    "t_statistic": 1.6329931618554518,
+                    "p_value": 0.17780780835622137,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0022845169604053693,
+                    "std_improvement": 0.00312826636534057,
+                    "t_statistic": 1.632960439627226,
+                    "p_value": 0.177814652056184,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.00023670163230920215,
+                    "std_improvement": 0.0005292809402285365,
+                    "t_statistic": 0.9999999999999999,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0009426197078234056,
+                    "std_improvement": 0.0009945931127349483,
+                    "t_statistic": -2.119220127945756,
+                    "p_value": 0.10143111285385227,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "mean_improvement": 0.005333333333333324,
+                    "std_improvement": 0.007302967433402201,
+                    "t_statistic": 1.632993161855452,
+                    "p_value": 0.17780780835622137,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.005774855303883631,
+                    "std_improvement": 0.007989814927823418,
+                    "t_statistic": 1.6161787396027643,
+                    "p_value": 0.1813608285662769,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.00014515274795491996,
+                    "std_improvement": 0.0018170504307901288,
+                    "t_statistic": 0.1786254283580657,
+                    "p_value": 0.8669140659032585,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.006123724356957882,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0002874136327146282,
+                    "std_improvement": 0.006489416648812075,
+                    "t_statistic": -0.0990345442725906,
+                    "p_value": 0.9258754700619515,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 6.967492687181256e-05,
+                    "std_improvement": 8.721771434208797e-05,
+                    "t_statistic": 1.7863099714081536,
+                    "p_value": 0.14858784535124653,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "mean_improvement": 0.003141361256544495,
+                    "std_improvement": 0.004682864874345108,
+                    "t_statistic": 1.499999999999997,
+                    "p_value": 0.20800000000000066,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0030776764961597536,
+                    "std_improvement": 0.004681044331242725,
+                    "t_statistic": 1.4701620773455852,
+                    "p_value": 0.21546557376716896,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0003991386952636912,
+                    "std_improvement": 0.0007289707008252136,
+                    "t_statistic": 1.224330763979749,
+                    "p_value": 0.288004260376729,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": 1.778822766431668e-05,
+                    "std_improvement": 2.6601301340054897e-05,
+                    "t_statistic": 1.4952533993802093,
+                    "p_value": 0.20916985211221958,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": 0.0015269607194801638,
+                "std_improvement": 0.0028608918516630573,
+                "t_statistic": 1.687821148625319,
+                "p_value": 0.12571681123509837,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_2": {
+                "mean_improvement": -7.191621608648724e-06,
+                "std_improvement": 0.0036924995650637147,
+                "t_statistic": -0.006158945709455115,
+                "p_value": 0.9952202617013013,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_3": {
+                "mean_improvement": 0.0018340978881925042,
+                "std_improvement": 0.004232045396418089,
+                "t_statistic": 1.3704783940413514,
+                "p_value": 0.2037458112677262,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_4": {
+                "mean_improvement": 0.0025597956641684183,
+                "std_improvement": 0.006343752762442564,
+                "t_statistic": 1.2760246098050796,
+                "p_value": 0.2338920200972008,
                 "is_significant": false,
                 "overall_result": "insignificantly positive"
             },
             "Loop_5": {
-                "mean_improvement": 0.0009351432880844613,
-                "std_improvement": 0.0028271771166289814,
-                "t_statistic": 1.0459842475281236,
-                "p_value": 0.32284644980222105,
+                "mean_improvement": 0.002016854338617158,
+                "std_improvement": 0.004800150861376766,
+                "t_statistic": 1.3286777026406689,
+                "p_value": 0.2166555421378975,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            }
+        }
+    },
+    "version_21": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 1.2429758310317993,
+                "restore_mag": -0.82478928565979
+            },
+            {
+                "loop": 2,
+                "beta": 1.2429758310317993,
+                "restore_mag": -0.82478928565979
+            },
+            {
+                "loop": 3,
+                "beta": 1.2429758310317993,
+                "restore_mag": -0.82478928565979
+            },
+            {
+                "loop": 4,
+                "beta": 1.2429758310317993,
+                "restore_mag": -0.82478928565979
+            },
+            {
+                "loop": 5,
+                "beta": 1.2429758310317993,
+                "restore_mag": -0.82478928565979
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": 0.0030000000000000027,
+                    "std_improvement": 0.002738612787525833,
+                    "t_statistic": 2.4494897427831783,
+                    "p_value": 0.07048399691021992,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.003660696647693573,
+                    "std_improvement": 0.0028169273557742637,
+                    "t_statistic": 2.9058493583333935,
+                    "p_value": 0.04386007588788929,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0009295630184427466,
+                    "std_improvement": 0.0015324704532217383,
+                    "t_statistic": -1.3563498690875688,
+                    "p_value": 0.24649487138769863,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0010000000000000009,
+                    "std_improvement": 0.0022360679774997916,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0014132443324415434,
+                    "std_improvement": 0.0019759175695331305,
+                    "t_statistic": 1.5993128685536577,
+                    "p_value": 0.18499882859437888,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0011682223133219454,
+                    "std_improvement": 0.0005217580207736734,
+                    "t_statistic": -5.006582364649553,
+                    "p_value": 0.007455650886902778,
+                    "is_significant": true,
+                    "overall_result": "significantly negative"
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0035355339059327407,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": -4.715617591866117e-05,
+                    "std_improvement": 0.0036306959892521166,
+                    "t_statistic": -0.029042479795942752,
+                    "p_value": 0.9782219668579014,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 6.415533742591875e-05,
+                    "std_improvement": 0.0001434556956037907,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 3.459450933214203e-05,
+                    "std_improvement": 7.735567451492042e-05,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0007156705879916906,
+                    "std_improvement": 0.000499192943419723,
+                    "t_statistic": 3.205750612746818,
+                    "p_value": 0.032721027673725124,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "mean_improvement": 0.0009999999999999788,
+                    "std_improvement": 0.002236067977499742,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.001009369131095239,
+                    "std_improvement": 0.002257017991518851,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0010675497459252102,
+                    "std_improvement": 0.0009967255527599133,
+                    "t_statistic": -2.394955958178787,
+                    "p_value": 0.0747643766104209,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "mean_improvement": 0.0026666666666666726,
+                    "std_improvement": 0.005962847939999452,
+                    "t_statistic": 1.0000000000000002,
+                    "p_value": 0.3739009663000589,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0025371594351790263,
+                    "std_improvement": 0.007010006227896731,
+                    "t_statistic": 0.8093089766793929,
+                    "p_value": 0.46372900651442184,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.001821641469397404,
+                    "std_improvement": 0.005846214276888041,
+                    "t_statistic": -0.6967439035391355,
+                    "p_value": 0.5243318188118491,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "mean_improvement": -0.0020000000000000018,
+                    "std_improvement": 0.002738612787525833,
+                    "t_statistic": -1.6329931618554523,
+                    "p_value": 0.17780780835622123,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0023054109831659895,
+                    "std_improvement": 0.0031568139995004386,
+                    "t_statistic": -1.6329931618554518,
+                    "p_value": 0.17780780835622137,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -1.1597475634681876e-05,
+                    "std_improvement": 0.00018042221584077815,
+                    "t_statistic": -0.14373365145582584,
+                    "p_value": 0.8926612349537799,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "mean_improvement": -2.2204460492503132e-17,
+                    "std_improvement": 0.0052356020942408155,
+                    "t_statistic": -9.483280465404624e-15,
+                    "p_value": 0.9999999999999929,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -9.70509922793683e-05,
+                    "std_improvement": 0.005379323056302741,
+                    "t_statistic": -0.04034199354623434,
+                    "p_value": 0.9697537591539926,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0005989489536106804,
+                    "std_improvement": 0.0006798813657735576,
+                    "t_statistic": -1.969888634617934,
+                    "p_value": 0.12018484675404288,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "mean_improvement": -0.001000000000000023,
+                    "std_improvement": 0.005477225575051635,
+                    "t_statistic": -0.40824829046387434,
+                    "p_value": 0.7039999999999924,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.003308913812291392,
+                    "std_improvement": 0.007751899599297357,
+                    "t_statistic": -0.9544700781008804,
+                    "p_value": 0.3938956606196001,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 1.7666423404720413e-05,
+                    "std_improvement": 2.6417420324562103e-06,
+                    "t_statistic": 14.953512934614265,
+                    "p_value": 0.00011650375285863532,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": -3.583628647505499e-05,
+                "std_improvement": 0.0034219764476668513,
+                "t_statistic": -0.03311661838605775,
+                "p_value": 0.9743044105534794,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_2": {
+                "mean_improvement": -0.00017199738583559276,
+                "std_improvement": 0.0035555601255565887,
+                "t_statistic": -0.1529726601796991,
+                "p_value": 0.8817945944667891,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_3": {
+                "mean_improvement": -0.0008270948485065322,
+                "std_improvement": 0.007297100808736053,
+                "t_statistic": -0.35843050970890916,
+                "p_value": 0.7282847395656769,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_4": {
+                "mean_improvement": 0.0011370533921244209,
+                "std_improvement": 0.0030649500101045317,
+                "t_statistic": 1.173160582873944,
+                "p_value": 0.2708439861525175,
                 "is_significant": false,
                 "overall_result": "insignificantly positive"
             },
-            "Loop_6": {
-                "mean_improvement": 0.0010404617312512077,
-                "std_improvement": 0.0032902288889958098,
-                "t_statistic": 1.0,
-                "p_value": 0.3434363961379136,
+            "Loop_5": {
+                "mean_improvement": 0.0013461411747358154,
+                "std_improvement": 0.0031186980614474817,
+                "t_statistic": 1.3649516818964338,
+                "p_value": 0.20541422699742543,
                 "is_significant": false,
                 "overall_result": "insignificantly positive"
+            }
+        }
+    },
+    "version_22": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 1.1343166828155518,
+                "restore_mag": -1.2578625679016113
+            },
+            {
+                "loop": 2,
+                "beta": 1.1343166828155518,
+                "restore_mag": -1.2578625679016113
+            },
+            {
+                "loop": 3,
+                "beta": 1.1343166828155518,
+                "restore_mag": -1.2578625679016113
+            },
+            {
+                "loop": 4,
+                "beta": 1.1343166828155518,
+                "restore_mag": -1.2578625679016113
+            },
+            {
+                "loop": 5,
+                "beta": 1.1343166828155518,
+                "restore_mag": -1.2578625679016113
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": -0.0010000000000000009,
+                    "std_improvement": 0.006519202405202654,
+                    "t_statistic": -0.3429971702850177,
+                    "p_value": 0.7488684500235265,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0018960912496515992,
+                    "std_improvement": 0.005506544130059962,
+                    "t_statistic": -0.769954589597983,
+                    "p_value": 0.48427708569822914,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0021956795802382774,
+                    "std_improvement": 0.0012056696797309763,
+                    "t_statistic": -4.0721674275797515,
+                    "p_value": 0.015195854849804971,
+                    "is_significant": true,
+                    "overall_result": "significantly negative"
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 0.001000000000000023,
+                    "std_improvement": 0.005477225575051635,
+                    "t_statistic": 0.40824829046387434,
+                    "p_value": 0.7039999999999924,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 5.279035348142447e-05,
+                    "std_improvement": 0.006762409013977878,
+                    "t_statistic": 0.017455734886297716,
+                    "p_value": 0.9869090298327488,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0002792872624930304,
+                    "std_improvement": 0.001790273666890493,
+                    "t_statistic": 0.3488323130334257,
+                    "p_value": 0.7448029919887181,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "mean_improvement": 2.2204460492503132e-17,
+                    "std_improvement": 0.0035355339059327017,
+                    "t_statistic": 1.4043333874306949e-14,
+                    "p_value": 0.9999999999999895,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 7.51119739350603e-05,
+                    "std_improvement": 0.0036303511638277456,
+                    "t_statistic": 0.04626425160091109,
+                    "p_value": 0.9653172749742762,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.00032424815453104894,
+                    "std_improvement": 0.00030131011896323895,
+                    "t_statistic": -2.406294609703233,
+                    "p_value": 0.07385064644392599,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "mean_improvement": -2.2204460492503132e-17,
+                    "std_improvement": 0.004777748521530717,
+                    "t_statistic": -1.0392067066987055e-14,
+                    "p_value": 0.9999999999999922,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -2.4563243662489852e-05,
+                    "std_improvement": 0.004880807797703085,
+                    "t_statistic": -0.011253277091358944,
+                    "p_value": 0.9915602648416976,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.002285714285714313,
+                    "std_improvement": 0.003129843185743844,
+                    "t_statistic": -1.632993161855452,
+                    "p_value": 0.17780780835622137,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0022902079914612237,
+                    "std_improvement": 0.003136156789044398,
+                    "t_statistic": -1.6329096712926032,
+                    "p_value": 0.17782527055721045,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0006974867894222466,
+                    "std_improvement": 0.0006367154135473669,
+                    "t_statistic": -2.4494897427831783,
+                    "p_value": 0.07048399691021992,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "mean_improvement": -0.0010000000000000009,
+                    "std_improvement": 0.005477225575051666,
+                    "t_statistic": -0.4082482904638631,
+                    "p_value": 0.7040000000000001,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0009983299057904071,
+                    "std_improvement": 0.005518257242638919,
+                    "t_statistic": -0.40453596763654565,
+                    "p_value": 0.7065163958262645,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0057709149741708935,
+                    "std_improvement": 0.01288131066653603,
+                    "t_statistic": 1.0017736943602242,
+                    "p_value": 0.37314015004370515,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "mean_improvement": 0.005333333333333334,
+                    "std_improvement": 0.01520233900132183,
+                    "t_statistic": 0.7844645405527367,
+                    "p_value": 0.47662066727284064,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0042183212408747565,
+                    "std_improvement": 0.016715395054637386,
+                    "t_statistic": 0.5642973447349278,
+                    "p_value": 0.6026911526092007,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0015727508077119194,
+                    "std_improvement": 0.0023173821337834203,
+                    "t_statistic": 1.5175648704816616,
+                    "p_value": 0.20372848165442806,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "mean_improvement": 0.0020000000000000018,
+                    "std_improvement": 0.004472135954999583,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.002327708987336319,
+                    "std_improvement": 0.004511584624831719,
+                    "t_statistic": 1.1536779114977473,
+                    "p_value": 0.312873828149488,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0002986052234466319,
+                    "std_improvement": 0.00023164210356624537,
+                    "t_statistic": 2.882470707110603,
+                    "p_value": 0.04490138732469809,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "mean_improvement": -0.0010471204188481575,
+                    "std_improvement": 0.0043804189870894255,
+                    "t_statistic": -0.5345224838248406,
+                    "p_value": 0.6213082950375023,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0011395974714448532,
+                    "std_improvement": 0.004042744753876725,
+                    "t_statistic": -0.6303186494012503,
+                    "p_value": 0.5627018881735608,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0007616103449429844,
+                    "std_improvement": 0.0007303983000483921,
+                    "t_statistic": -2.3316216693641594,
+                    "p_value": 0.08010966612577924,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "mean_improvement": -0.0030000000000000027,
+                    "std_improvement": 0.004472135954999583,
+                    "t_statistic": -1.5,
+                    "p_value": 0.208,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0024668681908875502,
+                    "std_improvement": 0.003601870618975319,
+                    "t_statistic": -1.5314500574497973,
+                    "p_value": 0.20041513756394835,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 7.84852322810561e-05,
+                    "std_improvement": 4.429041303311989e-06,
+                    "t_statistic": 39.62444750268338,
+                    "p_value": 2.4235757285786527e-06,
+                    "is_significant": true,
+                    "overall_result": "significantly positive"
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": -0.0009505934747911949,
+                "std_improvement": 0.005390245564602353,
+                "t_statistic": -0.5576815514630064,
+                "p_value": 0.5906611858030708,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_2": {
+                "mean_improvement": 0.00041807778575170815,
+                "std_improvement": 0.0038531923029663305,
+                "t_statistic": 0.3431123956822772,
+                "p_value": 0.7393922491593621,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_3": {
+                "mean_improvement": 0.00032971224586046953,
+                "std_improvement": 0.011442622378361347,
+                "t_statistic": 0.09111911893030762,
+                "p_value": 0.9293937482516703,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_4": {
+                "mean_improvement": -0.001077058727749497,
+                "std_improvement": 0.0071941022049829,
+                "t_statistic": -0.47343763772114866,
+                "p_value": 0.6471738760536311,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_5": {
+                "mean_improvement": 0.0002089994222932323,
+                "std_improvement": 0.0027619544377898847,
+                "t_statistic": 0.23929221824341498,
+                "p_value": 0.8162394301598908,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            }
+        }
+    },
+    "version_23": {
+        "internal_parameters": [
+            {
+                "loop": 1,
+                "beta": 1.140737533569336,
+                "restore_mag": -1.2593872547149658
+            },
+            {
+                "loop": 2,
+                "beta": 1.140737533569336,
+                "restore_mag": -1.2593872547149658
+            },
+            {
+                "loop": 3,
+                "beta": 1.140737533569336,
+                "restore_mag": -1.2593872547149658
+            },
+            {
+                "loop": 4,
+                "beta": 1.140737533569336,
+                "restore_mag": -1.2593872547149658
+            },
+            {
+                "loop": 5,
+                "beta": 1.140737533569336,
+                "restore_mag": -1.2593872547149658
+            }
+        ],
+        "benchmark_statistics": {
+            "banking_intent": {
+                "accuracy": {
+                    "mean_improvement": -0.0010000000000000009,
+                    "std_improvement": 0.006519202405202654,
+                    "t_statistic": -0.3429971702850177,
+                    "p_value": 0.7488684500235265,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0008026782299227931,
+                    "std_improvement": 0.006541541903084031,
+                    "t_statistic": -0.2743761505709207,
+                    "p_value": 0.7973828151728052,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 5.8189314991454606e-05,
+                    "std_improvement": 0.003745782107672945,
+                    "t_statistic": 0.0347364742915796,
+                    "p_value": 0.9739541912414875,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "finance_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.0010000000000000009,
+                    "std_improvement": 0.004183300132670382,
+                    "t_statistic": -0.5345224838248488,
+                    "p_value": 0.6213082950374971,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.001161820600815311,
+                    "std_improvement": 0.007576016101960669,
+                    "t_statistic": -0.3429123969800361,
+                    "p_value": 0.7489275864703251,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.0026047769283705086,
+                    "std_improvement": 0.0016885383474839963,
+                    "t_statistic": -3.449408351748885,
+                    "p_value": 0.026068549429759624,
+                    "is_significant": true,
+                    "overall_result": "significantly negative"
+                }
+            },
+            "movie_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.0010000000000000009,
+                    "std_improvement": 0.005477225575051666,
+                    "t_statistic": -0.4082482904638631,
+                    "p_value": 0.7040000000000001,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0010321702125252851,
+                    "std_improvement": 0.005710500007921993,
+                    "t_statistic": -0.40416824382367994,
+                    "p_value": 0.7067659049371391,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -0.00032002122127901614,
+                    "std_improvement": 0.0,
+                    "t_statistic": -Infinity,
+                    "p_value": 0.0,
+                    "is_significant": true,
+                    "overall_result": "significantly negative"
+                }
+            },
+            "spam_detection": {
+                "accuracy": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0,
+                    "std_improvement": 0.0,
+                    "t_statistic": 0.0,
+                    "p_value": 1.0,
+                    "is_significant": false,
+                    "overall_result": "insignificantly neutral"
+                }
+            },
+            "sst2_sentiment": {
+                "accuracy": {
+                    "mean_improvement": -0.002285714285714291,
+                    "std_improvement": 0.005111012519999531,
+                    "t_statistic": -1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.002285714285714291,
+                    "std_improvement": 0.005111012519999531,
+                    "t_statistic": -1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0001117190383067606,
+                    "std_improvement": 0.0002627571233828236,
+                    "t_statistic": 0.9507310813068136,
+                    "p_value": 0.3955776652003877,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "subjectivity": {
+                "accuracy": {
+                    "mean_improvement": 0.0010000000000000009,
+                    "std_improvement": 0.0022360679774997916,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0009966992256840168,
+                    "std_improvement": 0.002228687221750866,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.00014519807569086593,
+                    "std_improvement": 0.0007420997787332587,
+                    "t_statistic": 0.4375055440673251,
+                    "p_value": 0.6843303611930883,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_emotion": {
+                "accuracy": {
+                    "mean_improvement": 0.002666666666666662,
+                    "std_improvement": 0.005962847939999428,
+                    "t_statistic": 1.0,
+                    "p_value": 0.37390096630005887,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0011900946275946178,
+                    "std_improvement": 0.004365984482481172,
+                    "t_statistic": 0.6095148751986748,
+                    "p_value": 0.5751069821091396,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0016589394172621852,
+                    "std_improvement": 0.0027756603925358876,
+                    "t_statistic": 1.336439183095838,
+                    "p_value": 0.25236091627168256,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_hate_speech": {
+                "accuracy": {
+                    "mean_improvement": -0.0040000000000000036,
+                    "std_improvement": 0.004183300132670382,
+                    "t_statistic": -2.138089935299395,
+                    "p_value": 0.09930068321372679,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.004786534457171965,
+                    "std_improvement": 0.0048698687954002095,
+                    "t_statistic": -2.19780385726018,
+                    "p_value": 0.09287983166909312,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": 0.0002639271572500803,
+                    "std_improvement": 0.0011308795426734285,
+                    "t_statistic": 0.5218584671929821,
+                    "p_value": 0.6293329970622564,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                }
+            },
+            "tweet_irony": {
+                "accuracy": {
+                    "mean_improvement": -0.003141361256544473,
+                    "std_improvement": 0.002867657369136968,
+                    "t_statistic": -2.4494897427831783,
+                    "p_value": 0.07048399691021992,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "f1_score": {
+                    "mean_improvement": -0.0032500130873595046,
+                    "std_improvement": 0.0027874090387065165,
+                    "t_statistic": -2.607170347152259,
+                    "p_value": 0.059596960660118374,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                },
+                "ari_score": {
+                    "mean_improvement": -6.587841039200834e-05,
+                    "std_improvement": 0.001018177214975106,
+                    "t_statistic": -0.14467874719604765,
+                    "p_value": 0.8919615426700248,
+                    "is_significant": false,
+                    "overall_result": "insignificantly negative"
+                }
+            },
+            "tweet_offensive": {
+                "accuracy": {
+                    "mean_improvement": 0.0020000000000000018,
+                    "std_improvement": 0.010954451150103331,
+                    "t_statistic": 0.4082482904638631,
+                    "p_value": 0.7040000000000001,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "f1_score": {
+                    "mean_improvement": 0.0018117464954111816,
+                    "std_improvement": 0.01110783113609035,
+                    "t_statistic": 0.3647146118897806,
+                    "p_value": 0.7337886510407953,
+                    "is_significant": false,
+                    "overall_result": "insignificantly positive"
+                },
+                "ari_score": {
+                    "mean_improvement": -4.6084901022255905e-05,
+                    "std_improvement": 9.738098094316562e-06,
+                    "t_statistic": -10.582042861352582,
+                    "p_value": 0.0004512841667235521,
+                    "is_significant": true,
+                    "overall_result": "significantly negative"
+                }
+            }
+        },
+        "rank_statistics": {
+            "Loop_1": {
+                "mean_improvement": -0.002679344956069063,
+                "std_improvement": 0.005264683448943877,
+                "t_statistic": -1.6093717277838842,
+                "p_value": 0.1419958622058323,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
+            },
+            "Loop_2": {
+                "mean_improvement": 0.0012283578301638676,
+                "std_improvement": 0.007471056680024017,
+                "t_statistic": 0.519927594098726,
+                "p_value": 0.6156593061448465,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_3": {
+                "mean_improvement": -0.0038061910583622404,
+                "std_improvement": 0.005224875527768554,
+                "t_statistic": -2.3036401327118314,
+                "p_value": 0.046720264634512294,
+                "is_significant": true,
+                "overall_result": "significantly negative"
+            },
+            "Loop_4": {
+                "mean_improvement": 0.0008502320531855179,
+                "std_improvement": 0.003266248557821841,
+                "t_statistic": 0.823167551443374,
+                "p_value": 0.4316829386064832,
+                "is_significant": false,
+                "overall_result": "insignificantly positive"
+            },
+            "Loop_5": {
+                "mean_improvement": -0.0002532491313277485,
+                "std_improvement": 0.0053269788688343565,
+                "t_statistic": -0.15033738450515519,
+                "p_value": 0.8838138191831909,
+                "is_significant": false,
+                "overall_result": "insignificantly negative"
             }
         }
     }

@@ -250,7 +250,7 @@ class Harvester:
         ## Forge matrices for ALL layers
         A_list, B_list = [], []
         
-        target_rank = 64
+        target_rank = 16
 
         for layer_idx in range(num_layers):
             all_x = torch.cat(self.radar_activations[layer_idx]['x'], dim=0)

@@ -103,6 +103,7 @@ class ModelScrewDriver(nn.Module):
             B_max = B_f32.amax(dim=(1, 3))
 
             sentence_features = torch.cat([A_mean, A_std, A_max, B_mean, B_std, B_max], dim=-1).to(A_small.dtype)
+            sentence_features = torch.zeros_like(sentence_features)
 
         # --- 2. COMPRESSION & FUSION ---
         sent_feat = self.sentence_compressor(sentence_features)
@@ -186,6 +187,7 @@ class ModelScrewDriver(nn.Module):
         # As delta_i increases, alpha slightly decays, then mahnitude_scalar compensates
         delta_expanded = delta_i.view(B, L, 1, 1)
         alpha = (1.0 - (beta * torch.exp(lamb * (delta_expanded - 1))))
+        
 
         # 3. Generate and Apply Magnitude
         A_i = raw_A 
@@ -194,4 +196,4 @@ class ModelScrewDriver(nn.Module):
         A_large = A_i * gate_expanded * alpha
         B_large = B_i
         
-        return A_large, B_large, gate
+        return A_large, B_large, gate, alpha

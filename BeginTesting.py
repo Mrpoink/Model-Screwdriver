@@ -98,17 +98,18 @@ def evaluate_model(eval_task_config, screwdriver, large_model, small_model, harv
         )
         
         with torch.inference_mode():
-            A_large, B_large, gate = screwdriver(
+            A_large, B_large, gate, _ = screwdriver(
                 A_small_b[0].unsqueeze(0).to(device), 
                 B_small_b[0].unsqueeze(0).to(device), 
                 prompt_emb, 
-                hard=False 
+                hard=True
             )
             
             # TOP-K ROUTING: Force the top 3 layers to open
             k_val = 3
             active_layers = torch.topk(gate.squeeze(), k=k_val).indices.tolist()
             active_layers_snapshot = active_layers
+            
             delta_W_seq = torch.matmul(B_large.squeeze(0), A_large.squeeze(0)).transpose(-1, -2)
 
         # C. Inject Weights
@@ -256,7 +257,7 @@ def main():
     }
 
     ## Configuration
-    model_name = 15
+    model_name = 22
     eval_samples = 1000
     
     print(f"\n{'='*40}\nEXECUTING FULL PIPELINE: {model_name}\n{'='*40}")
@@ -265,7 +266,7 @@ def main():
     # --- 1. BUILD DATASET ---
     print(f"  [1/3] Building Dataset for {model_name}...")
     data_start = time.perf_counter()
-    BuildDatasetMain(model_name=model_name)
+    #BuildDatasetMain(model_name=model_name)
     data_end = time.perf_counter()
     
     # Runs the entire pipeline 50 times to get as many samples as possible for evaluation
@@ -276,7 +277,7 @@ def main():
         # --- 2. TRAIN SCREWDRIVER ---
         print(f"\n  [2/3] Training Screwdriver for {model_name}...")
         train_start = time.perf_counter()
-        iteration_metrics['avg_w'], iteration_metrics['avg_r'] = ScrewdriverTrainMain(model_name=model_name, target_rank=64)
+        iteration_metrics['avg_w'], iteration_metrics['avg_r'] = ScrewdriverTrainMain(model_name=model_name, target_rank=16)
         train_end = time.perf_counter()
         
         # Made for us to originally iterate through each rank and see the best, however we just default to 6 here
@@ -298,7 +299,7 @@ def main():
             large_model = BertModel.from_pretrained('bert-large-uncased').to(device).eval()
             harvester = Harvester(small_model, large_model, tokenizer, device=device)
             
-            screwdriver = ModelScrewDriver(d_small=768, d_large=1024, d_prompt=768, target_rank=64, num_large_layers=24).to(device)
+            screwdriver = ModelScrewDriver(d_small=768, d_large=1024, d_prompt=768, target_rank=16, num_large_layers=24).to(device)
             weights_path = f"ModelScrewdriver_{model_name}.pth"
             
             # Catch file not found if training failed
